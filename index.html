@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══ SEO ═══════════════════════════════════════════ -->
+  <title>Paroles de Motivation | Rêve grand, combats fort</title>
+  <meta name="description" content="Paroles de Motivation est une plateforme d'inspiration, de formation et d'accompagnement dédiée à la jeunesse congolaise, fondée par Blaises-Pascal Hamici." />
+  <meta name="keywords" content="Paroles de Motivation, motivation, jeunesse congolaise, conférences, livres, accompagnement, jeunes écrivains, Kinshasa, développement personnel" />
+  <meta name="author" content="Paroles de Motivation" />
+  <link rel="canonical" href="https://parolesmotivation.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Paroles de Motivation | Rêve grand, combats fort" />
+  <meta property="og:description" content="Une plateforme d'inspiration, de formation et d'accompagnement dédiée à la jeunesse congolaise." />
+  <meta property="og:image"       content="assets/logo.png" />
+  <meta property="og:url"         content="https://parolesmotivation.com/" />
+  <meta property="og:locale"      content="fr_FR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Paroles de Motivation | Rêve grand, combats fort" />
+  <meta name="twitter:description" content="Inspirer, former et accompagner la jeunesse congolaise." />
+  <meta name="twitter:image"       content="assets/logo.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+
+  <!-- ═══ Fonts ══════════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- ═══ Tailwind CSS CDN ════════════════════════════════ -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'pm-blue':      '#0115B0',
+            'pm-electric':  '#2563FF',
+            'pm-light':     '#EAF1FF',
+            'pm-soft':      '#F4F8FF',
+            'pm-text':      '#0F172A',
+            'pm-gray':      '#64748B',
+            'pm-border':    '#DCE6FF',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- ═══ Custom CSS ══════════════════════════════════════ -->
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+
+<body class="bg-white text-pm-text">
+
+<!-- ═══════════════════════════════════════════════════════
+     PAGE LOADER
+     ════════════════════════════════════════════════════ -->
+<div id="page-loader">
+  <img src="assets/logo.png" alt="Paroles de Motivation" id="loader-logo" />
+  <p id="loader-slogan">Rêve grand</p>
+  <p id="loader-download">Téléchargement...</p>
+  <div id="loader-bar"><div id="loader-progress"></div></div>
+  <p id="loader-percent">0%</p>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     HEADER / NAVIGATION
+     ════════════════════════════════════════════════════ -->
+<header id="navbar">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between">
+
+      <!-- Logo (légèrement agrandi h-16) -->
+      <a href="#accueil" class="flex items-center gap-3 flex-shrink-0">
+        <img src="assets/logo.png" alt="Logo Paroles de Motivation" class="h-16 w-auto" />
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6">
+        <a href="#accueil"    class="nav-link" data-section="accueil">Accueil</a>
+        <a href="#apropos"    class="nav-link" data-section="apropos">À propos</a>
+        <a href="#activites"  class="nav-link" data-section="activites">Activités</a>
+        <a href="#galeries"   class="nav-link" data-section="galeries">Galeries</a>
+        <a href="#programme"  class="nav-link" data-section="programme">Programme écrivains</a>
+        <a href="#livres"     class="nav-link" data-section="livres">Livres</a>
+        <a href="#articles"   class="nav-link" data-section="articles">Articles</a>
+        <a href="#partenaires" class="nav-link" data-section="partenaires">Partenaires</a>
+        <a href="#contact"    class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <!-- Desktop CTA + hamburger -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/243974928038" target="_blank" rel="noopener noreferrer"
+           class="btn-primary btn-nav-cta hidden lg:inline-flex text-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+          </svg>
+          Rejoindre le programme
+        </a>
+        <button id="hamburger-btn" class="hamburger lg:hidden flex flex-col gap-1.5 p-2" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="lg:hidden">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1">
+      <a href="#accueil"    class="nav-link block py-3 px-4 rounded-lg hover:bg-blue-50" data-section="accueil">Accueil</a>
+      <a href="#apropos"    class="nav-link block py-3 px-4 rounded-lg hover:bg-blue-50" data-section="apropos">À propos</a>
+      <a href="#activites"  class="nav-link block py-3 px-4 rounded-lg hover:bg-blue-50" data-section="activites">Activités</a>
+      <a href="#galeries"   class="nav-link block py-3 px-4 rounded-lg hover:bg-blue-50" data-section="galeries">Galeries</a>
+      <a href="#programme"  class="nav-link block py-3 px-4 rounded-lg hover:bg-blue-50" data-section="programme">Programme écrivains</a>
+      <a href="#livres"     class="nav-link block py-3 px-4 rounded-lg hover:bg-blue-50" data-section="livres">Livres</a>
+      <a href="#articles"   class="nav-link block py-3 px-4 rounded-lg hover:bg-blue-50" data-section="articles">Articles</a>
+      <a href="#partenaires" class="nav-link block py-3 px-4 rounded-lg hover:bg-blue-50" data-section="partenaires">Partenaires</a>
+      <a href="#contact"    class="nav-link block py-3 px-4 rounded-lg hover:bg-blue-50" data-section="contact">Contact</a>
+      <div class="pt-3 pb-2">
+        <a href="https://wa.me/243974928038" target="_blank" rel="noopener noreferrer" class="btn-primary w-full justify-center">
+          Rejoindre le programme
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     HERO SECTION
+     ════════════════════════════════════════════════════ -->
+<section id="accueil">
+  <!-- Background glow -->
+  <div class="hero-glow"></div>
+
+  <!-- Decorative orbs -->
+  <div class="hero-orb-1"></div>
+  <div class="hero-orb-2"></div>
+  <div class="hero-orb-3"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+    <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16 items-center">
+
+      <!-- ── Left column (text) ── -->
+      <div class="lg:col-span-3">
+
+        <!-- Badge pill -->
+        <div class="hero-badge hero-animate-1">
+          <span class="hero-badge-dot"></span>
+          Depuis 2023 · Kinshasa, RDC
+        </div>
+
+        <!-- Main title -->
+        <h1 class="hero-animate-2 text-5xl md:text-6xl xl:text-7xl font-black mb-5 leading-tight text-pm-text">
+          Paroles de<br />
+          <span class="text-gradient">Motivation</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero-animate-3 text-xl md:text-2xl font-semibold mb-5" style="font-family:'Montserrat',sans-serif;color:#0115B0;">
+          Une voix qui inspire, une vision qui forme, une mission qui transforme la jeunesse.
+        </p>
+
+        <!-- Description -->
+        <p class="hero-animate-3 text-base md:text-lg leading-relaxed mb-10 max-w-xl" style="color:#475569;">
+          Paroles de Motivation accompagne les jeunes avant, pendant et après leurs défis à travers la motivation, l'écriture, les conférences, les formations et l'édification spirituelle.
+        </p>
+
+        <!-- Buttons -->
+        <div class="hero-animate-4 flex flex-wrap gap-4">
+          <a href="#vision" class="btn-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M16 8s-3-5.5-8-5.5S0 8 0 8s3 5.5 8 5.5S16 8 16 8zM1.173 8a13 13 0 0 1 1.66-2.043C4.12 4.668 5.88 3.5 8 3.5s3.879 1.168 5.168 2.457A13 13 0 0 1 14.828 8a13 13 0 0 1-1.66 2.043C11.879 11.332 10.119 12.5 8 12.5s-3.879-1.168-5.168-2.457A13 13 0 0 1 1.172 8z"/>
+              <path d="M8 5.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/>
+            </svg>
+            Découvrir notre vision
+          </a>
+          <a href="https://wa.me/243817388921" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+            </svg>
+            Contacter sur WhatsApp
+          </a>
+        </div>
+
+        <!-- Stats row with animated counters -->
+        <div class="hero-animate-4 hero-stats-row">
+          <div class="hero-stat-item">
+            <span class="hero-stat-number" data-counter="500" data-prefix="+" data-suffix="">+500</span>
+            <span class="hero-stat-label">Jeunes touchés</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-number" data-counter="4" data-prefix="" data-suffix="">4</span>
+            <span class="hero-stat-label">Événements majeurs</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-number" data-counter="2" data-prefix="" data-suffix="">2</span>
+            <span class="hero-stat-label">Livres publiés</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-number" data-counter="2023" data-prefix="" data-suffix="">2023</span>
+            <span class="hero-stat-label">Fondée</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ── Right column (visual) — hidden on mobile ── -->
+      <div class="hero-visual lg:col-span-2 hero-animate-3">
+        <div class="hero-visual-circle">
+          <!-- PM logo centered in the decorative circle -->
+          <img src="assets/logo.png" alt="Paroles de Motivation" />
+
+          <!-- Rotating dashed ring -->
+          <div class="hero-ring">
+            <div class="hero-ring-dot"></div>
+          </div>
+        </div>
+
+        <!-- Floating mini card 1 — top left of circle -->
+        <div class="hero-float-card" style="top:5%;left:-10%;">
+          <div class="hero-float-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+            </svg>
+          </div>
+          <div>
+            <p style="color:var(--text-dark);">+500</p>
+            <p style="color:var(--text-gray);font-size:0.65rem;font-weight:500;">Jeunes touchés</p>
+          </div>
+        </div>
+
+        <!-- Floating mini card 2 — bottom right of circle -->
+        <div class="hero-float-card" style="bottom:8%;right:-8%;">
+          <div class="hero-float-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M2.5 3a.5.5 0 0 0 0 1h11a.5.5 0 0 0 0-1h-11zm5 3a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1h-6zm0 3a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1h-6zm-5 3a.5.5 0 0 0 0 1h11a.5.5 0 0 0 0-1h-11z"/>
+            </svg>
+          </div>
+          <div>
+            <p style="color:var(--text-dark);">2 Livres</p>
+            <p style="color:var(--text-gray);font-size:0.65rem;font-weight:500;">Publiés</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION IMPACT EN CHIFFRES
+     ════════════════════════════════════════════════════ -->
+<section id="impact" class="py-20" style="background:#F4F8FF;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-14 animate-on-scroll">
+      <span class="section-tag">Impact</span>
+      <h2 class="section-title mt-3">Notre impact en chiffres</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Des jeunes touchés, formés et accompagnés à travers la RDC.</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5">
+      <div class="counter-card animate-on-scroll delay-1">
+        <div class="counter-number" data-counter="250" data-prefix="+" data-suffix="">250</div>
+        <p class="text-pm-gray text-sm mt-1 leading-snug">Jeunes à<br/>TO SOLOLA 3</p>
+      </div>
+      <div class="counter-card animate-on-scroll delay-2">
+        <div class="counter-number" data-counter="130" data-prefix="+" data-suffix="">130</div>
+        <p class="text-pm-gray text-sm mt-1 leading-snug">Conférences<br/>d'équipement</p>
+      </div>
+      <div class="counter-card animate-on-scroll delay-3">
+        <div class="counter-number" data-counter="150" data-prefix="+" data-suffix="">150</div>
+        <p class="text-pm-gray text-sm mt-1 leading-snug">Jeunes au<br/>Symposium d'éveil</p>
+      </div>
+      <div class="counter-card animate-on-scroll delay-4">
+        <div class="counter-number" data-counter="130" data-prefix="+" data-suffix="">130</div>
+        <p class="text-pm-gray text-sm mt-1 leading-snug">Conférence<br/>et vernissage</p>
+      </div>
+      <div class="counter-card animate-on-scroll delay-5">
+        <div class="counter-number" data-counter="5" data-prefix="+" data-suffix="">5</div>
+        <p class="text-pm-gray text-sm mt-1 leading-snug">Jeunes écrivains<br/>accompagnés</p>
+      </div>
+      <div class="counter-card animate-on-scroll delay-5">
+        <div class="counter-number" data-counter="2" data-prefix="" data-suffix="">2</div>
+        <p class="text-pm-gray text-sm mt-1 leading-snug">Livres<br/>publiés</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION À PROPOS
+     ════════════════════════════════════════════════════ -->
+<section id="apropos" class="py-24" style="background:white;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <div class="animate-on-scroll">
+        <span class="section-tag">À propos</span>
+        <h2 class="section-title mt-3">Une plateforme née pour relever une génération</h2>
+        <div class="section-divider mt-4 ml-0"></div>
+        <p class="text-pm-gray mt-6 leading-relaxed">
+          Paroles de Motivation a été créée le <strong class="text-pm-text">1er octobre 2023</strong> par M. Blaises-Pascal Hamici. À ses débuts, l'initiative se concentrait sur la création de contenu en ligne à travers Facebook et TikTok, afin de partager des paroles inspirantes et édifiantes.
+        </p>
+        <p class="text-pm-gray mt-4 leading-relaxed">
+          Avec le temps, cette présence numérique est devenue une véritable structure d'impact, organisée autour des conférences, des ateliers, des symposiums, des publications et de l'accompagnement des jeunes écrivains.
+        </p>
+        <p class="text-pm-gray mt-4 leading-relaxed">
+          Aujourd'hui, Paroles de Motivation agit comme un vrai mouvement : inspirer, former, orienter et équiper la jeunesse congolaise pour qu'elle devienne une génération de responsables, de créateurs et de bâtisseurs.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-8">
+          <a href="#vision" class="btn-primary">Notre vision</a>
+          <a href="#fondateur" class="btn-secondary">Le fondateur</a>
+        </div>
+      </div>
+
+      <div class="animate-on-scroll delay-2">
+        <div class="slogan-card">
+          <p class="text-pm-gray text-sm font-semibold uppercase tracking-widest mb-3" style="font-family:'Montserrat',sans-serif;">Notre slogan</p>
+          <h3 class="text-3xl md:text-4xl font-black text-gradient mb-6" style="font-family:'Montserrat',sans-serif;">
+            Rêve grand,<br/>combats fort.
+          </h3>
+          <p class="text-pm-gray leading-relaxed">
+            Nous croyons qu'une parole bien déposée peut relever une vie, réveiller une destinée et transformer une génération. Paroles de Motivation existe pour inspirer, former et accompagner la jeunesse congolaise vers une vie de foi, de responsabilité, d'excellence et d'impact.
+          </p>
+          <div class="mt-6 pt-5 flex items-center gap-3" style="border-top:1px solid var(--border-light);">
+            <span class="blue-dot"></span>
+            <p class="text-pm-gray text-sm">Fondée le 1er octobre 2023 · Kinshasa, RDC</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 mt-6">
+          <div class="text-center p-4 rounded-2xl" style="background:var(--light-blue);border:1px solid var(--border-light);">
+            <p class="text-2xl font-black text-gradient" style="font-family:'Montserrat',sans-serif;">2023</p>
+            <p class="text-pm-gray text-xs mt-1">Fondée</p>
+          </div>
+          <div class="text-center p-4 rounded-2xl" style="background:var(--light-blue);border:1px solid var(--border-light);">
+            <p class="text-2xl font-black text-gradient" style="font-family:'Montserrat',sans-serif;">+500</p>
+            <p class="text-pm-gray text-xs mt-1">Jeunes touchés</p>
+          </div>
+          <div class="text-center p-4 rounded-2xl" style="background:var(--light-blue);border:1px solid var(--border-light);">
+            <p class="text-2xl font-black text-gradient" style="font-family:'Montserrat',sans-serif;">2</p>
+            <p class="text-pm-gray text-xs mt-1">Livres publiés</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION VISION / MISSION / BUT
+     ════════════════════════════════════════════════════ -->
+<section id="vision" class="py-24" style="background:#F4F8FF;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Identité</span>
+      <h2 class="section-title mt-3">Vision, Mission &amp; But</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Les piliers fondateurs qui guident chacune de nos actions.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <div class="card p-8 text-center animate-on-scroll delay-1">
+        <div class="value-icon mx-auto mb-5" style="width:64px;height:64px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M16 8s-3-5.5-8-5.5S0 8 0 8s3 5.5 8 5.5S16 8 16 8zM1.173 8a13 13 0 0 1 1.66-2.043C4.12 4.668 5.88 3.5 8 3.5s3.879 1.168 5.168 2.457A13 13 0 0 1 14.828 8a13 13 0 0 1-1.66 2.043C11.879 11.332 10.119 12.5 8 12.5s-3.879-1.168-5.168-2.457A13 13 0 0 1 1.172 8z"/>
+            <path d="M8 5.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold mb-4" style="font-family:'Montserrat',sans-serif;">Notre Vision</h3>
+        <p class="text-pm-gray leading-relaxed text-sm">
+          Bâtir une jeunesse forte, éclairée et transformée, capable de devenir une réponse concrète pour sa génération. Une jeunesse qui ne subit pas son époque, mais qui la façonne.
+        </p>
+      </div>
+
+      <div class="card p-8 text-center animate-on-scroll delay-2" style="border-color:var(--electric-blue);box-shadow:0 8px 40px rgba(37,99,255,0.12);">
+        <div class="value-icon mx-auto mb-5" style="width:64px;height:64px;background:var(--light-blue);">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+            <path d="M10.97 4.97a.235.235 0 0 0-.02.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-1.071-1.05z"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold mb-4" style="font-family:'Montserrat',sans-serif;">Notre Mission</h3>
+        <p class="text-pm-gray leading-relaxed text-sm">
+          Accompagner les jeunes <strong class="text-pm-text">avant</strong> leurs défis par la formation et l'orientation, <strong class="text-pm-text">pendant</strong> en les soutenant dans leurs combats, et <strong class="text-pm-text">après</strong> en les aidant à témoigner et à devenir des sources d'inspiration.
+        </p>
+      </div>
+
+      <div class="card p-8 text-center animate-on-scroll delay-3">
+        <div class="value-icon mx-auto mb-5" style="width:64px;height:64px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872l-.1-.34zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold mb-4" style="font-family:'Montserrat',sans-serif;">Notre But</h3>
+        <p class="text-pm-gray leading-relaxed text-sm">
+          Former, orienter et équiper la jeunesse congolaise afin qu'elle devienne une génération responsable, compétente et spirituellement enracinée en Jésus-Christ.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION NOS VALEURS
+     ════════════════════════════════════════════════════ -->
+<section id="valeurs" class="py-24" style="background:white;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Valeurs</span>
+      <h2 class="section-title mt-3">Nos valeurs fondamentales</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Les convictions qui guident chacune de nos actions et chacun de nos programmes.</p>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
+
+      <div class="value-card animate-on-scroll delay-1">
+        <div class="value-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm0 13A6 6 0 1 1 8 2a6 6 0 0 1 0 12z"/>
+            <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+          </svg>
+        </div>
+        <h4 class="font-bold text-sm mt-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Foi</h4>
+        <p class="text-pm-gray text-xs mt-2 leading-relaxed">Agir avec confiance en Dieu, source de toute inspiration et de toute transformation.</p>
+      </div>
+
+      <div class="value-card animate-on-scroll delay-1">
+        <div class="value-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M9.669.864 8 0 6.331.864l-1.858.282-.842 1.68-1.337 1.32L2.6 6l-.306 1.854 1.337 1.32.842 1.68 1.858.282L8 12l1.669-.864 1.858-.282.842-1.68 1.337-1.32L13.4 6l.306-1.854-1.337-1.32-.842-1.68z"/>
+          </svg>
+        </div>
+        <h4 class="font-bold text-sm mt-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Excellence</h4>
+        <p class="text-pm-gray text-xs mt-2 leading-relaxed">Viser le meilleur dans chaque action, chaque programme et chaque publication.</p>
+      </div>
+
+      <div class="value-card animate-on-scroll delay-2">
+        <div class="value-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+            <path d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/>
+          </svg>
+        </div>
+        <h4 class="font-bold text-sm mt-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Responsabilité</h4>
+        <p class="text-pm-gray text-xs mt-2 leading-relaxed">Assumer ses engagements envers la structure, les jeunes et la communauté.</p>
+      </div>
+
+      <div class="value-card animate-on-scroll delay-2">
+        <div class="value-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z"/>
+          </svg>
+        </div>
+        <h4 class="font-bold text-sm mt-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Discipline</h4>
+        <p class="text-pm-gray text-xs mt-2 leading-relaxed">Persévérer avec rigueur et régularité dans la formation et la progression personnelle.</p>
+      </div>
+
+      <div class="value-card animate-on-scroll delay-3">
+        <div class="value-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
+          </svg>
+        </div>
+        <h4 class="font-bold text-sm mt-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Leadership</h4>
+        <p class="text-pm-gray text-xs mt-2 leading-relaxed">Former des jeunes capables d'influencer positivement leur entourage et leur génération.</p>
+      </div>
+
+      <div class="value-card animate-on-scroll delay-3">
+        <div class="value-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h12zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2z"/>
+            <path d="M4 8a4 4 0 1 1 8 0 4 4 0 0 1-8 0zm4-3a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+          </svg>
+        </div>
+        <h4 class="font-bold text-sm mt-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Impact</h4>
+        <p class="text-pm-gray text-xs mt-2 leading-relaxed">Laisser une trace durable dans la vie des jeunes, des familles et des communautés.</p>
+      </div>
+
+      <div class="value-card animate-on-scroll delay-4">
+        <div class="value-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M12.146.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1 0 .708l-10 10a.5.5 0 0 1-.168.11l-5 2a.5.5 0 0 1-.65-.65l2-5a.5.5 0 0 1 .11-.168l10-10zM11.207 2.5 13.5 4.793 14.793 3.5 12.5 1.207zm1.586 3L10.5 3.207 4 9.707V10h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.293l6.5-6.5zm-9.761 5.175-.106.106-1.528 3.821 3.821-1.528.106-.106A.5.5 0 0 1 5 12.5V12h-.5a.5.5 0 0 1-.5-.5V11h-.5a.5.5 0 0 1-.468-.325z"/>
+          </svg>
+        </div>
+        <h4 class="font-bold text-sm mt-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Écriture</h4>
+        <p class="text-pm-gray text-xs mt-2 leading-relaxed">Valoriser l'écriture comme outil puissant de témoignage, d'édification et de transmission.</p>
+      </div>
+
+      <div class="value-card animate-on-scroll delay-4">
+        <div class="value-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z"/>
+          </svg>
+        </div>
+        <h4 class="font-bold text-sm mt-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Transformation</h4>
+        <p class="text-pm-gray text-xs mt-2 leading-relaxed">Croire que chaque jeune peut être transformé et devenir un acteur de changement positif.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION FONDATEUR
+     ════════════════════════════════════════════════════ -->
+<section id="fondateur" class="py-24" style="background:#F4F8FF;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Fondateur</span>
+      <h2 class="section-title mt-3">Le fondateur</h2>
+      <div class="section-divider mt-4"></div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <div class="flex justify-center animate-on-scroll">
+        <img src="assets/hamisi.jpeg"
+             alt="Blaises-Pascal Hamici — Fondateur de Paroles de Motivation"
+             class="founder-photo w-full max-w-sm" />
+      </div>
+
+      <div class="animate-on-scroll delay-2">
+        <h3 class="text-3xl md:text-4xl font-black mb-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">
+          Blaises-Pascal <span class="text-gradient">HAMICI</span>
+        </h3>
+        <p class="font-semibold text-sm uppercase tracking-widest mb-6" style="color:var(--electric-blue);font-family:'Montserrat',sans-serif;">
+          Fondateur &amp; Coordinateur Général
+        </p>
+
+        <div class="founder-quote mb-6">
+          "Une parole bien déposée peut réveiller une destinée et transformer une génération."
+        </div>
+
+        <p class="text-pm-gray leading-relaxed mb-4">
+          Blaises-Pascal Hamici est un homme de foi, porteur d'une vision profonde pour la jeunesse congolaise. Motivateur, auteur, conférencier et juriste en formation, il est le fondateur et coordinateur général de Paroles de Motivation depuis le 1er octobre 2023.
+        </p>
+        <p class="text-pm-gray leading-relaxed mb-6">
+          À travers ses conférences, ses publications, ses programmes d'accompagnement et son engagement quotidien, il cherche à offrir à chaque jeune une parole utile, des outils concrets et un espace de croissance personnelle et spirituelle.
+        </p>
+
+        <div class="flex flex-wrap gap-2 mb-8">
+          <span class="px-3 py-1.5 rounded-full text-xs font-semibold" style="background:var(--light-blue);border:1px solid var(--border-light);color:var(--primary-blue);">Conférencier</span>
+          <span class="px-3 py-1.5 rounded-full text-xs font-semibold" style="background:var(--light-blue);border:1px solid var(--border-light);color:var(--primary-blue);">Auteur</span>
+          <span class="px-3 py-1.5 rounded-full text-xs font-semibold" style="background:var(--light-blue);border:1px solid var(--border-light);color:var(--primary-blue);">Motivateur</span>
+          <span class="px-3 py-1.5 rounded-full text-xs font-semibold" style="background:var(--light-blue);border:1px solid var(--border-light);color:var(--primary-blue);">Juriste en formation</span>
+          <span class="px-3 py-1.5 rounded-full text-xs font-semibold" style="background:var(--light-blue);border:1px solid var(--border-light);color:var(--primary-blue);">Directeur général MH</span>
+        </div>
+
+        <a href="#contact" class="btn-primary">Le contacter</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION ACTIVITÉS
+     ════════════════════════════════════════════════════ -->
+<section id="activites" class="py-24" style="background:white;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Activités</span>
+      <h2 class="section-title mt-3">Nos activités d'impact</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Des événements organisés pour inspirer, former, éveiller et équiper la jeunesse.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <div class="card activity-card overflow-hidden animate-on-scroll delay-1">
+        <div class="overflow-hidden">
+          <img src="assets/galleries/to-solola-3/img-01.jpg" alt="TO SOLOLA 3" class="activity-card-img" />
+        </div>
+        <div class="p-7">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="blue-dot"></span>
+            <span class="text-xs text-pm-gray font-semibold uppercase tracking-widest">Kinshasa · Salle INPS</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-pm-text" style="font-family:'Montserrat',sans-serif;">TO SOLOLA 3</h3>
+          <p class="text-pm-gray text-sm leading-relaxed mb-5">
+            Conférence organisée à Kinshasa, axée sur le développement personnel, sanctionnée par la sortie officielle du livre <em>100 Paroles de Motivation</em>. Elle a réuni plus de 250 jeunes dans la salle de l'INPS.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-2xl font-black text-gradient" style="font-family:'Montserrat',sans-serif;">+250</span>
+            <a href="#galeries" class="btn-secondary text-sm">Voir la galerie</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card activity-card overflow-hidden animate-on-scroll delay-2">
+        <div class="overflow-hidden">
+          <img src="assets/galleries/conferences-equipement/img-01.jpg" alt="Conférences d'équipement" class="activity-card-img" />
+        </div>
+        <div class="p-7">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="blue-dot"></span>
+            <span class="text-xs text-pm-gray font-semibold uppercase tracking-widest">Kinshasa · Silikin Village</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-pm-text" style="font-family:'Montserrat',sans-serif;">Conférences d'équipement</h3>
+          <p class="text-pm-gray text-sm leading-relaxed mb-5">
+            Conférences organisées autour de l'entrepreneuriat et du développement des capacités, en collaboration avec une structure partenaire. Elles ont réuni plus de 130 jeunes à Silikin Village.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-2xl font-black text-gradient" style="font-family:'Montserrat',sans-serif;">+130</span>
+            <a href="#galeries" class="btn-secondary text-sm">Voir la galerie</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card activity-card overflow-hidden animate-on-scroll delay-3">
+        <div class="overflow-hidden">
+          <img src="assets/galleries/symposium-eveil/img-01.jpg" alt="Symposium d'éveil" class="activity-card-img" />
+        </div>
+        <div class="p-7">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="blue-dot"></span>
+            <span class="text-xs text-pm-gray font-semibold uppercase tracking-widest">Mbanza-Ngungu · Salle des avocats</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-pm-text" style="font-family:'Montserrat',sans-serif;">Symposium d'éveil</h3>
+          <p class="text-pm-gray text-sm leading-relaxed mb-5">
+            Moment d'échanges organisé au Kongo Central, axé sur la motivation et la prise de conscience, avec la présentation officielle du livre <em>100 Paroles de Motivation</em>. L'activité a réuni plus de 150 jeunes.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-2xl font-black text-gradient" style="font-family:'Montserrat',sans-serif;">+150</span>
+            <a href="#galeries" class="btn-secondary text-sm">Voir la galerie</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card activity-card overflow-hidden animate-on-scroll delay-4">
+        <div class="overflow-hidden">
+          <img src="assets/galleries/conference-vernissage/img-01.jpg" alt="Conférence et vernissage" class="activity-card-img" />
+        </div>
+        <div class="p-7">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="blue-dot"></span>
+            <span class="text-xs text-pm-gray font-semibold uppercase tracking-widest">Kinshasa · Silikin Village</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-pm-text" style="font-family:'Montserrat',sans-serif;">Conférence et vernissage</h3>
+          <p class="text-pm-gray text-sm leading-relaxed mb-5">
+            Conférence organisée autour de l'écriture et de la publication du livre <em>Sous le poids du secret</em>. Elle a réuni plus de 130 jeunes à Silikin Village.
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-2xl font-black text-gradient" style="font-family:'Montserrat',sans-serif;">+130</span>
+            <a href="#galeries" class="btn-secondary text-sm">Voir la galerie</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION GALERIES
+     ════════════════════════════════════════════════════ -->
+<section id="galeries" class="py-24" style="background:#F4F8FF;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Galeries</span>
+      <h2 class="section-title mt-3">Galeries des activités récentes</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Découvrez en images les moments forts de nos conférences, symposiums et événements d'édification.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div class="card gallery-card overflow-hidden animate-on-scroll delay-1">
+        <div class="overflow-hidden rounded-t-xl">
+          <img src="assets/galleries/to-solola-3/img-03.jpg" alt="TO SOLOLA 3" class="gallery-cover" />
+        </div>
+        <div class="p-6">
+          <h3 class="font-bold mb-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">TO SOLOLA 3</h3>
+          <p class="text-xs text-pm-gray mb-1">Salle de l'INPS, Kinshasa</p>
+          <p class="text-xs font-semibold mb-3" style="color:var(--electric-blue);">+250 participants</p>
+          <p class="text-pm-gray text-xs leading-relaxed mb-5">
+            Grande conférence de développement personnel marquée par la sortie officielle du livre 100 Paroles de Motivation.
+          </p>
+          <button class="btn-primary w-full justify-center text-sm" data-gallery="to-solola-3">
+            Voir la galerie
+          </button>
+        </div>
+      </div>
+
+      <div class="card gallery-card overflow-hidden animate-on-scroll delay-2">
+        <div class="overflow-hidden rounded-t-xl">
+          <img src="assets/galleries/conferences-equipement/img-02.jpg" alt="Conférences d'équipement" class="gallery-cover" />
+        </div>
+        <div class="p-6">
+          <h3 class="font-bold mb-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Conférences d'équipement</h3>
+          <p class="text-xs text-pm-gray mb-1">Silikin Village, Kinshasa</p>
+          <p class="text-xs font-semibold mb-3" style="color:var(--electric-blue);">+130 participants</p>
+          <p class="text-pm-gray text-xs leading-relaxed mb-5">
+            Conférences axées sur l'entrepreneuriat, le leadership et le développement des capacités.
+          </p>
+          <button class="btn-primary w-full justify-center text-sm" data-gallery="conferences-equipement">
+            Voir la galerie
+          </button>
+        </div>
+      </div>
+
+      <div class="card gallery-card overflow-hidden animate-on-scroll delay-3">
+        <div class="overflow-hidden rounded-t-xl">
+          <img src="assets/galleries/symposium-eveil/img-02.jpg" alt="Symposium d'éveil" class="gallery-cover" />
+        </div>
+        <div class="p-6">
+          <h3 class="font-bold mb-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Symposium d'éveil</h3>
+          <p class="text-xs text-pm-gray mb-1">Salle des avocats, Mbanza-Ngungu</p>
+          <p class="text-xs font-semibold mb-3" style="color:var(--electric-blue);">+150 participants</p>
+          <p class="text-pm-gray text-xs leading-relaxed mb-5">
+            Moment d'échanges sur la motivation, la prise de conscience et la présentation du livre 100 Paroles de Motivation.
+          </p>
+          <button class="btn-primary w-full justify-center text-sm" data-gallery="symposium-eveil">
+            Voir la galerie
+          </button>
+        </div>
+      </div>
+
+      <div class="card gallery-card overflow-hidden animate-on-scroll delay-4">
+        <div class="overflow-hidden rounded-t-xl">
+          <img src="assets/galleries/conference-vernissage/img-03.jpg" alt="Conférence et vernissage" class="gallery-cover" />
+        </div>
+        <div class="p-6">
+          <h3 class="font-bold mb-1 text-pm-text" style="font-family:'Montserrat',sans-serif;">Conférence et vernissage</h3>
+          <p class="text-xs text-pm-gray mb-1">Silikin Village, Kinshasa</p>
+          <p class="text-xs font-semibold mb-3" style="color:var(--electric-blue);">+130 participants</p>
+          <p class="text-pm-gray text-xs leading-relaxed mb-5">
+            Conférence consacrée à l'écriture et à la publication du livre Sous le poids du secret.
+          </p>
+          <button class="btn-primary w-full justify-center text-sm" data-gallery="conference-vernissage">
+            Voir la galerie
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION PROGRAMME ÉCRIVAINS
+     ════════════════════════════════════════════════════ -->
+<section id="programme" class="py-24" style="background:white;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="programme-section p-10 md:p-16 animate-on-scroll">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+        <div>
+          <span class="section-tag">Programme écrivains</span>
+          <h2 class="section-title mt-3">Programme d'accompagnement des jeunes écrivains</h2>
+          <div class="section-divider mt-4 ml-0"></div>
+          <p class="text-pm-gray mt-6 leading-relaxed">
+            Paroles de Motivation accompagne les jeunes qui souhaitent se lancer dans l'écriture. Le programme aide les jeunes auteurs à structurer leurs idées, développer leurs manuscrits, préparer leurs publications et valoriser leurs œuvres.
+          </p>
+          <p class="text-pm-gray mt-4 leading-relaxed">
+            Que vous ayez une idée, un manuscrit en cours ou simplement le désir d'écrire, la structure vous accompagne à chaque étape de votre parcours d'auteur.
+          </p>
+
+          <div class="space-y-3 mt-7">
+            <div class="advantage-item">
+              <span class="advantage-dot mt-1"></span>
+              <div>
+                <p class="font-semibold text-sm text-pm-text" style="font-family:'Montserrat',sans-serif;">Structuration des idées</p>
+                <p class="text-pm-gray text-xs mt-0.5">Transformer votre concept en plan d'écriture solide et organisé.</p>
+              </div>
+            </div>
+            <div class="advantage-item">
+              <span class="advantage-dot mt-1"></span>
+              <div>
+                <p class="font-semibold text-sm text-pm-text" style="font-family:'Montserrat',sans-serif;">Développement du manuscrit</p>
+                <p class="text-pm-gray text-xs mt-0.5">Un suivi personnalisé tout au long de la rédaction de votre œuvre.</p>
+              </div>
+            </div>
+            <div class="advantage-item">
+              <span class="advantage-dot mt-1"></span>
+              <div>
+                <p class="font-semibold text-sm text-pm-text" style="font-family:'Montserrat',sans-serif;">Préparation à la publication</p>
+                <p class="text-pm-gray text-xs mt-0.5">Révision, mise en forme et accompagnement vers la publication.</p>
+              </div>
+            </div>
+            <div class="advantage-item">
+              <span class="advantage-dot mt-1"></span>
+              <div>
+                <p class="font-semibold text-sm text-pm-text" style="font-family:'Montserrat',sans-serif;">Valorisation de l'œuvre</p>
+                <p class="text-pm-gray text-xs mt-0.5">Promotion du livre à travers les événements et les réseaux de la structure.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center lg:text-left">
+          <div class="inline-block p-8 rounded-2xl mb-8" style="background:rgba(37,99,255,0.06);border:1px solid var(--border-light);">
+            <p class="text-5xl font-black text-gradient mb-3" style="font-family:'Montserrat',sans-serif;">+5</p>
+            <p class="text-pm-gray text-sm">Jeunes écrivains actuellement accompagnés par la structure</p>
+          </div>
+          <p class="text-pm-gray text-sm mb-6">
+            Vous avez un projet d'écriture ? Contactez-nous dès maintenant pour intégrer le programme.
+          </p>
+          <a href="https://wa.me/243974928038" target="_blank" rel="noopener noreferrer" class="btn-whatsapp inline-flex">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+            </svg>
+            Rejoindre le programme écrivains
+          </a>
+          <p class="text-pm-gray text-xs mt-3">+243 974 928 038</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION LIVRES DISPONIBLES
+     ════════════════════════════════════════════════════ -->
+<section id="livres" class="py-24" style="background:#F4F8FF;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Publications</span>
+      <h2 class="section-title mt-3">Livres disponibles</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Découvrez les ouvrages publiés et accompagnés par Paroles de Motivation, ainsi que les auteurs qui portent ces messages.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-5xl mx-auto">
+
+      <!-- Livre 1: 100 Paroles de Motivation -->
+      <div class="book-card animate-on-scroll delay-1">
+        <div class="flex flex-col sm:flex-row gap-7">
+          <!-- Couverture avec zoom au survol -->
+          <div class="flex-shrink-0 overflow-hidden rounded-xl" style="width:160px;">
+            <!-- Remplacer si nécessaire : assets/livre_hamisi.jpeg -->
+            <img src="assets/livre_hamisi.jpeg"
+                 alt="100 Paroles de Motivation — Blaises-Pascal Hamici"
+                 class="book-cover-img w-40 h-56 object-cover mx-auto sm:mx-0"
+                 style="box-shadow:0 8px 30px rgba(1,21,176,0.15);" />
+          </div>
+          <!-- Bouton mobile pour voir la couverture -->
+          <div class="book-cover-mobile-btn mt-2 sm:hidden flex justify-center">
+            <button class="btn-secondary text-xs" data-book-cover="assets/livre_hamisi.jpeg">
+              Voir la couverture
+            </button>
+          </div>
+          <div class="flex-1">
+            <span class="section-tag text-xs mb-3">2024</span>
+            <h3 class="text-xl font-black mb-2 text-pm-text" style="font-family:'Montserrat',sans-serif;">100 Paroles de Motivation</h3>
+            <div class="flex items-center gap-3 mb-4">
+              <img src="assets/hamisi.jpeg" alt="Blaises-Pascal HAMICI"
+                   class="w-9 h-9 rounded-full object-cover border-2" style="border-color:var(--border-light);" />
+              <div>
+                <p class="text-pm-text text-sm font-semibold" style="font-family:'Montserrat',sans-serif;">Blaises-Pascal HAMICI</p>
+                <p class="text-pm-gray text-xs">Auteur</p>
+              </div>
+            </div>
+            <p class="text-pm-gray text-sm leading-relaxed mb-5">
+              Un ouvrage inspirant qui rassemble des paroles fortes, profondes et motivantes destinées à encourager, relever et accompagner les lecteurs dans leur marche personnelle, spirituelle et sociale.
+            </p>
+            <a href="https://wa.me/243817388921?text=Bonjour,%20je%20souhaite%20demander%20le%20livre%20100%20Paroles%20de%20Motivation"
+               target="_blank" rel="noopener noreferrer" class="btn-primary text-sm">
+              Demander ce livre
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Livre 2: Sous le poids du secret -->
+      <div class="book-card animate-on-scroll delay-2">
+        <div class="flex flex-col sm:flex-row gap-7">
+          <!-- Couverture avec zoom au survol -->
+          <div class="flex-shrink-0 overflow-hidden rounded-xl" style="width:160px;">
+            <!-- Remplacer si nécessaire : assets/livre_donel.jpeg -->
+            <img src="assets/livre_donel.jpeg"
+                 alt="Sous le poids du secret — Donel Luzolo"
+                 class="book-cover-img w-40 h-56 object-cover mx-auto sm:mx-0"
+                 style="box-shadow:0 8px 30px rgba(1,21,176,0.15);" />
+          </div>
+          <!-- Bouton mobile pour voir la couverture -->
+          <div class="book-cover-mobile-btn mt-2 sm:hidden flex justify-center">
+            <button class="btn-secondary text-xs" data-book-cover="assets/livre_donel.jpeg">
+              Voir la couverture
+            </button>
+          </div>
+          <div class="flex-1">
+            <span class="section-tag text-xs mb-3">2026</span>
+            <h3 class="text-xl font-black mb-2 text-pm-text" style="font-family:'Montserrat',sans-serif;">Sous le poids du secret</h3>
+            <div class="flex items-center gap-3 mb-4">
+              <img src="assets/donel.jpeg" alt="Donel LUZOLO"
+                   class="w-9 h-9 rounded-full object-cover border-2" style="border-color:var(--border-light);" />
+              <div>
+                <p class="text-pm-text text-sm font-semibold" style="font-family:'Montserrat',sans-serif;">Donel LUZOLO</p>
+                <p class="text-pm-gray text-xs">Auteur</p>
+              </div>
+            </div>
+            <p class="text-pm-gray text-sm leading-relaxed mb-5">
+              Un roman qui explore les réalités humaines, les blessures silencieuses, les vérités cachées et les combats intérieurs que plusieurs personnes portent sans toujours pouvoir les exprimer.
+            </p>
+            <a href="https://wa.me/243817388921?text=Bonjour,%20je%20souhaite%20demander%20le%20livre%20Sous%20le%20poids%20du%20secret"
+               target="_blank" rel="noopener noreferrer" class="btn-primary text-sm">
+              Demander ce livre
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA après les livres -->
+    <div class="mt-16 text-center animate-on-scroll">
+      <div class="max-w-2xl mx-auto p-10 rounded-3xl" style="background:var(--light-blue);border:1.5px solid var(--border-light);">
+        <h3 class="text-2xl font-black mb-4 text-pm-text" style="font-family:'Montserrat',sans-serif;">
+          Vous souhaitez publier votre propre livre ?
+        </h3>
+        <p class="text-pm-gray leading-relaxed mb-6">
+          Paroles de Motivation accompagne les jeunes écrivains dans la structuration de leurs idées, l'écriture, la préparation à la publication et la valorisation de leurs œuvres.
+        </p>
+        <a href="https://wa.me/243974928038" target="_blank" rel="noopener noreferrer" class="btn-whatsapp inline-flex">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+          </svg>
+          Rejoindre le programme écrivains
+        </a>
+        <p class="text-pm-gray text-xs mt-3">+243 974 928 038</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION ÉQUIPE
+     ════════════════════════════════════════════════════ -->
+<section id="equipe" class="py-24" style="background:white;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Équipe</span>
+      <h2 class="section-title mt-3">Notre équipe dirigeante</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Des personnes engagées et passionnées au service de la jeunesse congolaise.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+
+      <div class="team-card animate-on-scroll delay-1">
+        <!-- Remplacer par la vraie photo — assets/hamisi.jpeg -->
+        <img src="assets/hamisi.jpeg" alt="Blaises-Pascal HAMICI" class="team-avatar" />
+        <h4 class="font-bold text-sm text-pm-text" style="font-family:'Montserrat',sans-serif;">Blaises-Pascal HAMICI</h4>
+        <p class="text-xs font-semibold mt-1 mb-2" style="color:var(--electric-blue);">Fondateur &amp; Coordinateur Général</p>
+        <p class="text-pm-gray text-xs leading-relaxed">Porteur de la vision, auteur, motivateur et initiateur de tous les programmes de la structure.</p>
+      </div>
+
+      <div class="team-card animate-on-scroll delay-2">
+        <!-- Remplacer par la vraie photo du membre -->
+        <div class="team-avatar-placeholder"><span>PM</span></div>
+        <h4 class="font-bold text-sm text-pm-text" style="font-family:'Montserrat',sans-serif;">Membre — À préciser</h4>
+        <p class="text-xs font-semibold mt-1 mb-2" style="color:var(--electric-blue);">Responsable Communication</p>
+        <p class="text-pm-gray text-xs leading-relaxed">Gestion de la communication digitale, des réseaux sociaux et de la visibilité de la structure.</p>
+      </div>
+
+      <div class="team-card animate-on-scroll delay-3">
+        <!-- Remplacer par la vraie photo du membre -->
+        <div class="team-avatar-placeholder"><span>PM</span></div>
+        <h4 class="font-bold text-sm text-pm-text" style="font-family:'Montserrat',sans-serif;">Membre — À préciser</h4>
+        <p class="text-xs font-semibold mt-1 mb-2" style="color:var(--electric-blue);">Responsable Logistique</p>
+        <p class="text-pm-gray text-xs leading-relaxed">Organisation et coordination des événements, conférences et activités sur le terrain.</p>
+      </div>
+
+      <div class="team-card animate-on-scroll delay-4">
+        <!-- Remplacer par la vraie photo du membre -->
+        <div class="team-avatar-placeholder"><span>PM</span></div>
+        <h4 class="font-bold text-sm text-pm-text" style="font-family:'Montserrat',sans-serif;">Membre — À préciser</h4>
+        <p class="text-xs font-semibold mt-1 mb-2" style="color:var(--electric-blue);">Responsable Programme Écrivains</p>
+        <p class="text-pm-gray text-xs leading-relaxed">Suivi et accompagnement des jeunes auteurs inscrits dans le programme d'écriture.</p>
+      </div>
+
+    </div>
+
+    <p class="text-center text-pm-gray text-xs mt-8 opacity-60">Les informations de l'équipe seront complétées prochainement. Remplacer les noms et photos dans le code HTML.</p>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION TÉMOIGNAGES
+     ════════════════════════════════════════════════════ -->
+<section id="temoignages" class="py-24" style="background:#F4F8FF;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Témoignages</span>
+      <h2 class="section-title mt-3">Ce que disent nos participants</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Des paroles reçues, des vies touchées, des destinées réveillées.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div class="testimonial-card animate-on-scroll delay-1">
+        <p class="text-pm-gray text-sm leading-relaxed mt-4 mb-6">
+          "Cette conférence m'a aidé à reprendre confiance en mon avenir. J'ai compris que mes rêves méritent que je me batte pour eux."
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs text-white" style="background:var(--gradient-btn);">J</div>
+          <div>
+            <p class="font-semibold text-xs text-pm-text" style="font-family:'Montserrat',sans-serif;">Jean-Marie K.</p>
+            <p class="text-pm-gray text-xs">Participant — TO SOLOLA 3</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card animate-on-scroll delay-2">
+        <p class="text-pm-gray text-sm leading-relaxed mt-4 mb-6">
+          "Paroles de Motivation m'a donné le courage de commencer à écrire mon livre. Aujourd'hui, j'avance avec une vraie feuille de route."
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs text-white" style="background:var(--gradient-btn);">R</div>
+          <div>
+            <p class="font-semibold text-xs text-pm-text" style="font-family:'Montserrat',sans-serif;">Rachel N.</p>
+            <p class="text-pm-gray text-xs">Programme écrivains</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card animate-on-scroll delay-3">
+        <p class="text-pm-gray text-sm leading-relaxed mt-4 mb-6">
+          "J'ai compris que ma génération a besoin de jeunes responsables et bien formés. Ces conférences m'ont ouvert les yeux sur ma propre valeur."
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs text-white" style="background:var(--gradient-btn);">E</div>
+          <div>
+            <p class="font-semibold text-xs text-pm-text" style="font-family:'Montserrat',sans-serif;">Esther M.</p>
+            <p class="text-pm-gray text-xs">Symposium d'éveil</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card animate-on-scroll delay-4">
+        <p class="text-pm-gray text-sm leading-relaxed mt-4 mb-6">
+          "Le vernissage du livre Sous le poids du secret m'a rappelé que l'écriture peut guérir et libérer. Une soirée inoubliable."
+        </p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs text-white" style="background:var(--gradient-btn);">A</div>
+          <div>
+            <p class="font-semibold text-xs text-pm-text" style="font-family:'Montserrat',sans-serif;">André L.</p>
+            <p class="text-pm-gray text-xs">Conférence et vernissage</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION ARTICLES RÉCENTS
+     ════════════════════════════════════════════════════ -->
+<section id="articles" class="py-24" style="background:white;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Articles</span>
+      <h2 class="section-title mt-3">Articles &amp; Pensées</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Découvrez nos réflexions, enseignements et messages destinés à inspirer, former et orienter la jeunesse.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <div class="card article-card overflow-hidden animate-on-scroll delay-1">
+        <!-- Image article 1 : rêver grand / persévérance — remplacer l'URL par une image locale si disponible -->
+        <div class="overflow-hidden" style="height:200px;">
+          <img
+            src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=600&h=200&fit=crop&auto=format"
+            alt="Rêver grand et combattre fort — motivation et persévérance"
+            class="article-hero-img" />
+        </div>
+        <div class="p-6">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="section-tag text-xs">Motivation</span>
+            <span class="text-pm-gray text-xs">5 juin 2026</span>
+          </div>
+          <h3 class="font-bold text-base mb-3 leading-snug text-pm-text" style="font-family:'Montserrat',sans-serif;">
+            Pourquoi rêver grand demande aussi de combattre fort
+          </h3>
+          <p class="text-pm-gray text-sm leading-relaxed mb-5">
+            Les grands rêves ne se réalisent pas seuls. Derrière chaque victoire visible, il y a une discipline invisible, un combat quotidien et une foi qui ne capitule pas.
+          </p>
+          <a href="#" class="btn-secondary text-sm w-full justify-center">Lire l'article</a>
+        </div>
+      </div>
+
+      <div class="card article-card overflow-hidden animate-on-scroll delay-2">
+        <!-- Image article 2 : écriture / transformation — remplacer l'URL par une image locale si disponible -->
+        <div class="overflow-hidden" style="height:200px;">
+          <img
+            src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600&h=200&fit=crop&auto=format"
+            alt="L'écriture comme outil de transformation personnelle"
+            class="article-hero-img" />
+        </div>
+        <div class="p-6">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="section-tag text-xs">Écriture</span>
+            <span class="text-pm-gray text-xs">28 mai 2026</span>
+          </div>
+          <h3 class="font-bold text-base mb-3 leading-snug text-pm-text" style="font-family:'Montserrat',sans-serif;">
+            L'écriture comme outil de transformation personnelle
+          </h3>
+          <p class="text-pm-gray text-sm leading-relaxed mb-5">
+            Écrire, c'est bien plus que coucher des mots sur du papier. C'est un acte de courage, de guérison, de témoignage et de transmission pour les générations futures.
+          </p>
+          <a href="#" class="btn-secondary text-sm w-full justify-center">Lire l'article</a>
+        </div>
+      </div>
+
+      <div class="card article-card overflow-hidden animate-on-scroll delay-3">
+        <!-- Image article 3 : jeunesse / foi / responsabilité — remplacer l'URL par une image locale si disponible -->
+        <div class="overflow-hidden" style="height:200px;">
+          <img
+            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&h=200&fit=crop&auto=format"
+            alt="La jeunesse, la foi et la responsabilité"
+            class="article-hero-img" />
+        </div>
+        <div class="p-6">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="section-tag text-xs">Jeunesse</span>
+            <span class="text-pm-gray text-xs">15 mai 2026</span>
+          </div>
+          <h3 class="font-bold text-base mb-3 leading-snug text-pm-text" style="font-family:'Montserrat',sans-serif;">
+            La jeunesse, la foi et la responsabilité
+          </h3>
+          <p class="text-pm-gray text-sm leading-relaxed mb-5">
+            La vraie maturité d'une génération se mesure à sa capacité de prendre ses responsabilités. Foi sans actes est morte, mais foi avec engagement change tout.
+          </p>
+          <a href="#" class="btn-secondary text-sm w-full justify-center">Lire l'article</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION AGENDA
+     ════════════════════════════════════════════════════ -->
+<section id="agenda" class="py-24" style="background:#F4F8FF;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Agenda</span>
+      <h2 class="section-title mt-3">Événements à venir</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Paroles de Motivation reste active. Suivez nos prochains événements et participez.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7 max-w-5xl mx-auto">
+
+      <div class="agenda-card animate-on-scroll delay-1">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="text-center p-3 rounded-xl min-w-14" style="background:var(--light-blue);border:1px solid var(--border-light);">
+            <p class="text-2xl font-black text-gradient leading-none" style="font-family:'Montserrat',sans-serif;">TBA</p>
+            <p class="text-pm-gray text-xs mt-1">2026</p>
+          </div>
+          <div>
+            <p class="text-xs text-pm-gray uppercase tracking-widest">Kinshasa, RDC</p>
+          </div>
+        </div>
+        <h3 class="font-bold text-base mb-2 text-pm-text" style="font-family:'Montserrat',sans-serif;">Prochaine grande conférence</h3>
+        <p class="text-pm-gray text-sm leading-relaxed mb-5">
+          Un nouvel événement de motivation et d'équipement est en préparation. Restez connectés pour les détails officiels.
+        </p>
+        <a href="#contact" class="btn-secondary text-sm w-full justify-center">Être informé</a>
+      </div>
+
+      <div class="agenda-card animate-on-scroll delay-2">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="text-center p-3 rounded-xl min-w-14" style="background:var(--light-blue);border:1px solid var(--border-light);">
+            <p class="text-2xl font-black text-gradient leading-none" style="font-family:'Montserrat',sans-serif;">TBA</p>
+            <p class="text-pm-gray text-xs mt-1">2026</p>
+          </div>
+          <div>
+            <p class="text-xs text-pm-gray uppercase tracking-widest">Kongo Central</p>
+          </div>
+        </div>
+        <h3 class="font-bold text-base mb-2 text-pm-text" style="font-family:'Montserrat',sans-serif;">Nouveau symposium d'éveil</h3>
+        <p class="text-pm-gray text-sm leading-relaxed mb-5">
+          Un deuxième symposium est prévu en province. L'objectif : toucher encore plus de jeunes dans les régions.
+        </p>
+        <a href="#contact" class="btn-secondary text-sm w-full justify-center">Être informé</a>
+      </div>
+
+      <div class="agenda-card animate-on-scroll delay-3">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="text-center p-3 rounded-xl min-w-14" style="background:var(--light-blue);border:1px solid var(--border-light);">
+            <p class="text-2xl font-black text-gradient leading-none" style="font-family:'Montserrat',sans-serif;">TBA</p>
+            <p class="text-pm-gray text-xs mt-1">2026</p>
+          </div>
+          <div>
+            <p class="text-xs text-pm-gray uppercase tracking-widest">Kinshasa, RDC</p>
+          </div>
+        </div>
+        <h3 class="font-bold text-base mb-2 text-pm-text" style="font-family:'Montserrat',sans-serif;">Lancement d'un nouveau livre</h3>
+        <p class="text-pm-gray text-sm leading-relaxed mb-5">
+          Un troisième ouvrage accompagné par Paroles de Motivation est en cours de finition. Plus d'informations très bientôt.
+        </p>
+        <a href="#contact" class="btn-secondary text-sm w-full justify-center">Être informé</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION PARTENAIRES
+     ════════════════════════════════════════════════════ -->
+<section id="partenaires" class="py-24" style="background:white;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <div class="animate-on-scroll">
+        <span class="section-tag">Partenariat</span>
+        <h2 class="section-title mt-3">Pourquoi devenir partenaire ?</h2>
+        <div class="section-divider mt-4 ml-0"></div>
+        <p class="text-pm-gray mt-5 mb-8 leading-relaxed">
+          Vous êtes une organisation, une entreprise, une église, une institution ou une personne désireuse de soutenir l'encadrement de la jeunesse ? Paroles de Motivation est ouverte aux collaborations avec des partenaires partageant la même vision de transformation.
+        </p>
+
+        <div class="space-y-4">
+          <div class="advantage-item">
+            <span class="advantage-dot mt-1"></span>
+            <p class="text-pm-gray text-sm">Soutenir la formation et l'équipement de la jeunesse congolaise</p>
+          </div>
+          <div class="advantage-item">
+            <span class="advantage-dot mt-1"></span>
+            <p class="text-pm-gray text-sm">Participer à des événements de grande envergure et d'impact réel</p>
+          </div>
+          <div class="advantage-item">
+            <span class="advantage-dot mt-1"></span>
+            <p class="text-pm-gray text-sm">Associer votre image à une vision positive, sérieuse et inspirante</p>
+          </div>
+          <div class="advantage-item">
+            <span class="advantage-dot mt-1"></span>
+            <p class="text-pm-gray text-sm">Contribuer à l'accompagnement des jeunes écrivains dans leur parcours</p>
+          </div>
+          <div class="advantage-item">
+            <span class="advantage-dot mt-1"></span>
+            <p class="text-pm-gray text-sm">Soutenir la publication de contenus éducatifs, spirituels et formateurs</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="animate-on-scroll delay-2">
+        <div class="p-10 rounded-3xl text-center" style="background:var(--light-blue);border:1.5px solid var(--border-light);">
+          <div class="w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6" style="background:white;border:2px solid var(--border-light);box-shadow:var(--shadow-card);">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="var(--electric-blue)" viewBox="0 0 16 16">
+              <path d="M12 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h8zM4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4z"/>
+              <path d="M8 4.5a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1H8v3a.5.5 0 0 1-1 0V9H4a.5.5 0 0 1 0-1h3V5a.5.5 0 0 1 .5-.5z"/>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-black mb-3 text-pm-text" style="font-family:'Montserrat',sans-serif;">Devenir partenaire officiel</h3>
+          <p class="text-pm-gray text-sm leading-relaxed mb-8">
+            En devenant partenaire officiel, vous investissez directement dans la transformation d'une génération. Ensemble, nous pouvons toucher plus de jeunes, organiser de plus grands événements et publier davantage de ressources.
+          </p>
+          <a href="https://wa.me/243817388921?text=Bonjour,%20je%20souhaite%20devenir%20partenaire%20de%20Paroles%20de%20Motivation"
+             target="_blank" rel="noopener noreferrer" class="btn-whatsapp inline-flex mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+            </svg>
+            Nous contacter pour un partenariat
+          </a>
+          <p class="text-pm-gray text-xs">+243 817 388 921</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION CONTACT
+     ════════════════════════════════════════════════════ -->
+<section id="contact" class="py-24" style="background:#F4F8FF;">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="section-tag">Contact</span>
+      <h2 class="section-title mt-3">Contactez-nous</h2>
+      <div class="section-divider mt-4"></div>
+      <p class="section-subtitle mt-4">Vous souhaitez participer, rejoindre un programme, devenir partenaire ou simplement en savoir plus ?</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-14">
+
+      <div class="animate-on-scroll">
+        <div class="card p-8 bg-white">
+
+          <!--
+            VERSION ACTUELLE :
+            Le formulaire est statique. Les visiteurs doivent utiliser le bouton WhatsApp ci-dessous pour contacter l'équipe directement.
+
+            VERSION FUTURE :
+            Connecter ce formulaire à un backend pour enregistrer automatiquement les demandes dans un fichier Excel.
+            Colonnes prévues : Date, Nom complet, Email, Téléphone, Type de demande, Sujet, Message, Statut, Commentaire interne.
+            Statuts possibles : Nouveau, En cours, Répondu, Terminé.
+            Outils suggérés : Formspree, EmailJS, ou backend Node.js/Python avec export Excel.
+          -->
+
+          <form id="contact-form" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-0 sm:gap-4">
+              <div class="form-group">
+                <label class="form-label" for="nom">Nom complet *</label>
+                <input type="text" id="nom" name="nom" class="form-input" placeholder="Votre nom complet" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Adresse email *</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="votre@email.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="telephone">Numéro de téléphone</label>
+              <input type="tel" id="telephone" name="telephone" class="form-input" placeholder="+243 XXX XXX XXX" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="type-demande">Type de demande *</label>
+              <select id="type-demande" name="type_demande" class="form-select" required>
+                <option value="" disabled selected>Sélectionnez le type de demande</option>
+                <option value="information">Demande d'information</option>
+                <option value="programme-ecrivains">Rejoindre le programme écrivains</option>
+                <option value="demande-livre">Demander un livre</option>
+                <option value="partenariat">Devenir partenaire</option>
+                <option value="activite">Participer à une activité</option>
+                <option value="autre">Autre demande</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="sujet">Sujet *</label>
+              <input type="text" id="sujet" name="sujet" class="form-input" placeholder="Objet de votre message" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Message *</label>
+              <textarea id="message" name="message" class="form-textarea" placeholder="Décrivez votre demande..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary w-full justify-center mt-2">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M15.964.686a.5.5 0 0 0-.65-.65L.767 5.855H.766l-.452.18a.5.5 0 0 0-.082.887l.41.26.001.002 4.995 3.178 3.178 4.995.002.002.26.41a.5.5 0 0 0 .886-.083l6-15Zm-1.833 1.89L6.637 10.07l-.215-.338a.5.5 0 0 0-.154-.154l-.338-.215 7.494-7.494 1.178-.471-.47 1.178Z"/>
+              </svg>
+              Envoyer le message
+            </button>
+          </form>
+
+          <div class="mt-5 p-4 rounded-xl text-center" style="background:var(--light-blue);border:1px solid var(--border-light);">
+            <p class="text-pm-gray text-xs leading-relaxed">
+              Le formulaire sera bientôt connecté à notre système de traitement des demandes.<br/>
+              Pour une réponse rapide, veuillez nous contacter directement sur WhatsApp.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="space-y-6 animate-on-scroll delay-2">
+
+        <div class="contact-info-card">
+          <div class="flex items-center gap-4">
+            <div class="value-icon flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="text-pm-gray text-xs mb-1 uppercase tracking-widest" style="font-family:'Montserrat',sans-serif;">Téléphones</p>
+              <p class="font-semibold text-sm text-pm-text">+243 817 388 921</p>
+              <p class="font-semibold text-sm text-pm-text">+243 974 928 038</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="flex items-center gap-4">
+            <div class="value-icon flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="text-pm-gray text-xs mb-1 uppercase tracking-widest" style="font-family:'Montserrat',sans-serif;">Email</p>
+              <a href="mailto:hamici.hmbp3@gmail.com" class="font-semibold text-sm text-pm-text hover:text-pm-electric transition-colors">hamici.hmbp3@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="flex items-center gap-4">
+            <div class="value-icon flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="text-pm-gray text-xs mb-1 uppercase tracking-widest" style="font-family:'Montserrat',sans-serif;">Réseaux sociaux</p>
+              <p class="text-sm text-pm-gray">TikTok : <span class="text-pm-text font-semibold">Paroles de motivation1</span></p>
+              <p class="text-sm text-pm-gray">Facebook : <span class="text-pm-text font-semibold">Paroles de motivation</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <a href="https://wa.me/243817388921" target="_blank" rel="noopener noreferrer"
+             class="btn-whatsapp w-full justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+            </svg>
+            Contacter sur WhatsApp
+          </a>
+          <a href="https://wa.me/243974928038" target="_blank" rel="noopener noreferrer"
+             class="btn-secondary w-full justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+            </svg>
+            Rejoindre le programme écrivains
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════════════════════ -->
+<footer class="pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-12" style="border-bottom:1px solid rgba(255,255,255,0.1);">
+
+      <div class="lg:col-span-2">
+        <img src="assets/logo.png" alt="Paroles de Motivation" class="h-16 w-auto mb-5" />
+        <p class="text-white font-black text-lg mb-1" style="font-family:'Montserrat',sans-serif;">Paroles de Motivation</p>
+        <p class="font-semibold text-sm mb-4" style="color:var(--electric-blue);">Rêve grand, combats fort.</p>
+        <p class="text-sm leading-relaxed max-w-md" style="color:rgba(255,255,255,0.55);">
+          Une plateforme d'inspiration, de formation et d'accompagnement dédiée à la jeunesse congolaise. Fondée le 1er octobre 2023 à Kinshasa, RDC.
+        </p>
+        <div class="flex gap-3 mt-5">
+          <a href="https://wa.me/243817388921" target="_blank" rel="noopener noreferrer"
+             class="w-10 h-10 rounded-xl flex items-center justify-center transition-all hover:scale-110"
+             style="background:rgba(37,99,255,0.15);border:1px solid rgba(37,99,255,0.3);"
+             aria-label="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="var(--electric-blue)" viewBox="0 0 16 16">
+              <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326z"/>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/parolesmotivation" target="_blank" rel="noopener noreferrer"
+             class="w-10 h-10 rounded-xl flex items-center justify-center transition-all hover:scale-110"
+             style="background:rgba(37,99,255,0.15);border:1px solid rgba(37,99,255,0.3);"
+             aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="var(--electric-blue)" viewBox="0 0 16 16">
+              <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+            </svg>
+          </a>
+          <a href="mailto:hamici.hmbp3@gmail.com"
+             class="w-10 h-10 rounded-xl flex items-center justify-center transition-all hover:scale-110"
+             style="background:rgba(37,99,255,0.15);border:1px solid rgba(37,99,255,0.3);"
+             aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="var(--electric-blue)" viewBox="0 0 16 16">
+              <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-widest mb-5" style="color:rgba(255,255,255,0.7);font-family:'Montserrat',sans-serif;">Navigation</h4>
+        <ul class="space-y-2.5">
+          <li><a href="#accueil"     class="footer-link">Accueil</a></li>
+          <li><a href="#apropos"     class="footer-link">À propos</a></li>
+          <li><a href="#vision"      class="footer-link">Vision &amp; Mission</a></li>
+          <li><a href="#activites"   class="footer-link">Nos activités</a></li>
+          <li><a href="#galeries"    class="footer-link">Galeries</a></li>
+          <li><a href="#programme"   class="footer-link">Programme écrivains</a></li>
+          <li><a href="#livres"      class="footer-link">Livres</a></li>
+          <li><a href="#articles"    class="footer-link">Articles</a></li>
+          <li><a href="#partenaires" class="footer-link">Partenaires</a></li>
+          <li><a href="#contact"     class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-widest mb-5" style="color:rgba(255,255,255,0.7);font-family:'Montserrat',sans-serif;">Contact</h4>
+        <ul class="space-y-4">
+          <li>
+            <p class="text-xs mb-1" style="color:rgba(255,255,255,0.35);">Téléphones</p>
+            <a href="tel:+243817388921" class="footer-link block">+243 817 388 921</a>
+            <a href="tel:+243974928038" class="footer-link block">+243 974 928 038</a>
+          </li>
+          <li>
+            <p class="text-xs mb-1" style="color:rgba(255,255,255,0.35);">Email</p>
+            <a href="mailto:hamici.hmbp3@gmail.com" class="footer-link break-all text-xs">hamici.hmbp3@gmail.com</a>
+          </li>
+          <li>
+            <p class="text-xs mb-1" style="color:rgba(255,255,255,0.35);">Réseaux</p>
+            <p class="footer-link text-xs">Facebook : Paroles de motivation</p>
+            <p class="footer-link text-xs">TikTok : Paroles de motivation1</p>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Copyright + Signature -->
+    <div class="pt-8 text-center">
+      <p class="text-sm" style="color:rgba(255,255,255,0.4);">
+        © <span id="footer-year">2026</span> Paroles de Motivation. All rights reserved.
+      </p>
+      <p class="text-xs mt-2" style="color:rgba(255,255,255,0.2);">
+        Developed and designed by Guy Bokoka.
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     LIGHTBOX MODAL GALERIE
+     ════════════════════════════════════════════════════ -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Galerie photos">
+
+  <div id="lightbox-overlay" class="absolute inset-0" style="z-index:1;"></div>
+
+  <div class="relative w-full h-full flex flex-col" style="z-index:2;">
+
+    <div class="flex items-center justify-between px-5 py-4" style="background:rgba(15,23,42,0.9);border-bottom:1px solid rgba(37,99,255,0.2);">
+      <h3 id="lightbox-title" class="font-bold text-base text-white" style="font-family:'Montserrat',sans-serif;"></h3>
+      <button id="lightbox-close" aria-label="Fermer la galerie"
+              class="w-9 h-9 rounded-full flex items-center justify-center transition-all hover:scale-110"
+              style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:white;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854Z"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="lightbox-grid" class="flex-1 overflow-y-auto"></div>
+
+    <div id="lightbox-viewer" style="display:none;" class="flex-1 flex flex-col items-center justify-center gap-4 p-4">
+
+      <div class="flex w-full max-w-4xl items-center justify-between px-2">
+        <button id="lightbox-back"
+                class="flex items-center gap-2 text-sm font-semibold transition-all"
+                style="font-family:'Montserrat',sans-serif;color:rgba(255,255,255,0.7);">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+          </svg>
+          Retour à la galerie
+        </button>
+        <span id="lightbox-counter" class="text-sm" style="color:rgba(255,255,255,0.5);"></span>
+      </div>
+
+      <img id="lightbox-img" src="" alt="" />
+
+      <div class="flex items-center gap-6">
+        <button id="lightbox-prev" aria-label="Photo précédente"
+                class="w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110"
+                style="background:rgba(37,99,255,0.2);border:1px solid rgba(37,99,255,0.4);color:white;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+          </svg>
+        </button>
+        <button id="lightbox-next" aria-label="Photo suivante"
+                class="w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110"
+                style="background:rgba(37,99,255,0.2);border:1px solid rgba(37,99,255,0.4);color:white;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     BOOK COVER MODAL (mobile)
+     ════════════════════════════════════════════════════ -->
+<div id="book-cover-modal" role="dialog" aria-modal="true" aria-label="Couverture du livre">
+  <button id="book-modal-close" aria-label="Fermer">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854Z"/>
+    </svg>
+  </button>
+  <img id="book-modal-img" src="" alt="Couverture du livre" />
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     FLOATING WHATSAPP BUTTON
+     ════════════════════════════════════════════════════ -->
+<a id="whatsapp-float"
+   href="https://wa.me/243817388921"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contacter sur WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="white" viewBox="0 0 16 16">
+    <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+  </svg>
+</a>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     SCRIPTS
+     ════════════════════════════════════════════════════ -->
+<script src="src/script.js"></script>
+
+</body>
+</html>
